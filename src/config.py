@@ -1,0 +1,9 @@
+# src/config.py
+DATA_DIR = r"./dataset/train"
+
+NUM_CLASSES = 15
+IMG_HEIGHT = 128
+IMG_WIDTH  = 128
+BATCH_SIZE = 32
+EPOCHS     = 15
+VALIDATION_SPLIT = 0.2
